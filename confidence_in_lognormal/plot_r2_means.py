@@ -44,4 +44,5 @@ plt.xticks(rotation = 45)
 plt.legend(loc = 'lower left')
 plt.tight_layout()
 
-plt.savefig('confidence_in_lognormal/ln_confidence_outputs/mean_r2_values_by_aquifer.png', dpi = 300)
+#plt.savefig('confidence_in_lognormal/ln_confidence_outputs/mean_r2_values_by_aquifer.png', dpi = 300)
+plt.show()

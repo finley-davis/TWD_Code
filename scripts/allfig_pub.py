@@ -59,7 +59,7 @@ for aquifer in aquifers:
     # Create a 2x2 grid
     fig, axs = plt.subplots(2, 2, figsize=(12, 10))
 
-    # Call your functions, but pass in the axis you want to draw on
+    # Call functions, but pass in the axis i wanna to draw on
     #No titles for pub, add these only for pres.
     analyze_aquifer_data_CI(aquifer_file, aquifer, 1920, 2023, ax=axs[0,0])
     #axs[0,0].set_title("Theil-Sen Regression Plot", fontsize=18)
